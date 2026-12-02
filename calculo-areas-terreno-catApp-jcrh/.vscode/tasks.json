@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build (mono)",
+            "type": "shell",
+            "command": "xbuild",
+            "args": [
+                "/p:Configuration=Debug",
+                "calculo-areas-terreno-catApp-jcrh.csproj"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "run (mono)",
+            "type": "shell",
+            "command": "mono",
+            "args": [
+                "bin/Debug/calculo-areas-terreno-catApp-jcrh.exe"
+            ],
+            "dependsOn": "build (mono)",
+            "problemMatcher": []
+        }
+    ]
+}
